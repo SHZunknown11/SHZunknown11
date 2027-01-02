@@ -44,6 +44,7 @@ I build web apps end to end in **TypeScript** and **Python**: data models, valid
 
 - 🚀 Co-founder of **[NAVNA](https://navna.online)**, a web and technology agency
 - 🧪 Building **[Lab-Forge](https://github.com/SHZunknown11/Lab-Forge)**, an AI lab-report generator that runs the code it writes
+- 🔧 Open source contributor: merged fixes in **hls.js**, **folium** and **SchemaStore**
 - 🎥 Former YouTuber (1.3K+ subscribers), language teacher and club founder
 - 🤝 Open to **internships** and **collaborations**: remote, hybrid or on-site
 
@@ -103,6 +104,23 @@ I build web apps end to end in **TypeScript** and **Python**: data models, valid
 - Client sites: **[NAVNA](https://navna.online)** and **[Parru Dutt Estate Developers](https://parruduttrealestate.com/)**
 
 </details>
+
+## 🔧 Open source contributions
+
+<p>
+  <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3ASHZunknown11+-user%3ASHZunknown11+-repo%3Ach4rannn%2Fproperty-tricity-live-&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Amerged%20author%3ASHZunknown11%20-user%3ASHZunknown11%20-repo%3Ach4rannn%2Fproperty-tricity-live-&label=merged%20pull%20requests&color=a371f7&style=flat-square" alt="Merged pull requests in open source projects" /></a>
+</p>
+
+Bug fixes I've had merged into projects that other developers rely on:
+
+| Project | What I fixed |
+| --- | --- |
+| **[hls.js](https://github.com/video-dev/hls.js/pull/8282)**<br/>HLS video player for the web | Thumbnail (I-frame) playlists could end up in the list of video qualities, and the player could even start on one |
+| **[folium](https://github.com/python-visualization/folium/pull/2515)**<br/>Interactive maps in Python | Turning on GeoMan's rotate mode called a method that doesn't exist and stopped the map's script |
+| **[SchemaStore](https://github.com/SchemaStore/schemastore/pull/6998)**<br/>JSON schemas used by code editors | Valid `buf.gen.yaml` files were marked as wrong, plus wrong default values in 20 schemas ([#6861](https://github.com/SchemaStore/schemastore/pull/6861), [#6880](https://github.com/SchemaStore/schemastore/pull/6880)) |
+
+- 🔍 **Code review:** while reviewing a [Chart.js](https://github.com/chartjs/Chart.js/pull/12341) fix, showed that large line charts could also lose their newest points at some widths, and suggested a test for it
+- 📚 **Docs and links:** repaired dead links and outdated entries in [github/gitignore](https://github.com/github/gitignore/pull/4968), [free-programming-books](https://github.com/EbookFoundation/free-programming-books/pull/13786), [developer-roadmap](https://github.com/nilbuild/developer-roadmap/pull/10711), [papers-we-love](https://github.com/papers-we-love/papers-we-love/pull/903) and more
 
 ## 🛠️ Tech stack
 
